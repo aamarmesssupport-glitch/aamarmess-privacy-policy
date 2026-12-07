@@ -1,252 +1,817 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Aamar Mess</title>
-  <meta name="description" content="Official Privacy Policy for the Aamar Mess Android application." />
-  /* Professional Design Update */
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official Privacy Policy of Aamar Mess Android Application">
+    <meta name="theme-color" content="#064e3b">
 
-body {
-    font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
-    font-size: 16px;
-    line-height: 1.75;
-    padding: 32px 20px 48px;
-}
+    <title>Privacy Policy | Aamar Mess</title>
 
-.container {
-    max-width: 900px;
-}
+    <style>
+        :root {
+            color-scheme: light;
+            --background: #f4f7f6;
+            --surface: #ffffff;
+            --soft: #ecfdf5;
+            --primary: #047857;
+            --heading: #064e3b;
+            --text: #374151;
+            --muted: #64748b;
+            --border: #e2e8e5;
+            --green-border: #a7f3d0;
+            --shadow: 0 4px 24px rgba(0,0,0,0.04);
+        }
 
-header {
-    padding: 32px;
-    border-radius: 14px;
-    margin-bottom: 24px;
-}
+        [data-theme="dark"] {
+            color-scheme: dark;
+            --background: #101613;
+            --surface: #18211d;
+            --soft: #132e23;
+            --primary: #34d399;
+            --heading: #6ee7b7;
+            --text: #d1d5db;
+            --muted: #94a3b8;
+            --border: #2b3932;
+            --green-border: #24563e;
+            --shadow: none;
+        }
 
-.brand-name {
-    font-size: 30px;
-    font-weight: 700;
-}
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-.brand-tagline {
-    background: transparent;
-    padding: 0;
-    font-size: 14px;
-    font-weight: 400;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-header h1 {
-    font-size: 24px;
-    font-weight: 600;
-}
+        body {
+            font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            font-size: 16px;
+            line-height: 1.75;
+            -webkit-font-smoothing: antialiased;
+        }
 
-.meta {
-    font-size: 13px;
-}
+        .navbar {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+        }
 
-.card {
-    padding: 36px;
-    border-radius: 14px;
-}
+        .nav-content {
+            max-width: 960px;
+            margin: auto;
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
 
-.highlight-box {
-    font-size: 16px;
-    padding: 20px;
-    line-height: 1.75;
-}
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
 
-section {
-    padding: 24px 0;
-}
+        .brand-icon {
+            width: 46px;
+            height: 46px;
+            background: #047857;
+            color: white;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
 
-h2 {
-    font-size: 19px;
-    font-weight: 600;
-    margin-bottom: 12px;
-}
+        .brand-name {
+            font-size: 21px;
+            font-weight: 750;
+            color: var(--heading);
+            line-height: 1.3;
+        }
 
-p, ul {
-    font-size: 16px;
-    line-height: 1.75;
-}
+        .tagline {
+            font-size: 12px;
+            color: var(--muted);
+        }
 
-li {
-    margin-bottom: 8px;
-}
+        .theme-button {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 9px 14px;
+            border-radius: 9px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
 
-.contact-card {
-    padding: 20px;
-}
+        .theme-button:hover {
+            background: var(--soft);
+        }
 
-a {
-    overflow-wrap: anywhere;
-    text-decoration: underline;
-}
+        .container {
+            max-width: 960px;
+            margin: auto;
+            padding: 32px 24px;
+        }
 
-footer {
-    font-size: 13px;
-    margin-top: 28px;
-}
+        .hero {
+            background: #064e3b;
+            color: #ffffff;
+            padding: 40px;
+            border-radius: 18px;
+            margin-bottom: 24px;
+        }
 
-@media (max-width: 600px) {
-    body {
-        padding: 16px 12px 32px;
-    }
+        .hero-label {
+            color: #a7f3d0;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
 
-    header, .card {
-        padding: 20px;
-    }
+        .hero h1 {
+            font-size: 36px;
+            font-weight: 750;
+            letter-spacing: -1px;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
 
-    .brand-name {
-        font-size: 26px;
-    }
+        .hero-description {
+            color: #d1fae5;
+            font-size: 15px;
+            max-width: 600px;
+        }
 
-    header h1 {
-        font-size: 22px;
-    }
+        .metadata {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 24px;
+            margin-top: 24px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            color: #d1fae5;
+            font-size: 13px;
+        }
 
-    h2 {
-        font-size: 18px;
-    }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 36px;
+            box-shadow: var(--shadow);
+        }
 
-    p, ul, .highlight-box {
-        font-size: 15px;
-    }
+        .privacy-notice {
+            background: var(--soft);
+            border: 1px solid var(--green-border);
+            border-radius: 12px;
+            padding: 22px;
+            margin-bottom: 28px;
+        }
 
-    .brand-row {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
+        .privacy-notice h2 {
+            color: var(--heading);
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        section {
+            padding: 25px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section:first-of-type {
+            padding-top: 0;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        section h2 {
+            font-size: 19px;
+            font-weight: 700;
+            color: var(--heading);
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            padding-left: 24px;
+            margin: 12px 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        li::marker {
+            color: var(--primary);
+        }
+
+        strong {
+            font-weight: 650;
+        }
+
+        code {
+            background: var(--soft);
+            color: var(--heading);
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            overflow-wrap: anywhere;
+        }
+
+        button:focus-visible,
+        a:focus-visible {
+            outline: 3px solid var(--primary);
+            outline-offset: 4px;
+        }
+
+        .contact-card {
+            background: var(--soft);
+            border: 1px solid var(--green-border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 18px;
+        }
+
+        .contact-card p {
+            margin-bottom: 8px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background: #047857;
+            color: #ffffff;
+            padding: 11px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 14px;
+        }
+
+        .contact-button:hover {
+            background: #065f46;
+        }
+
+        footer {
+            text-align: center;
+            padding: 32px 10px 12px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .footer-brand {
+            font-weight: 700;
+            color: var(--heading);
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                font-size: 15px;
+            }
+
+            .nav-content {
+                padding: 14px 16px;
+            }
+
+            .brand-name {
+                font-size: 18px;
+            }
+
+            .brand-icon {
+                width: 40px;
+                height: 40px;
+            }
+
+            .tagline {
+                font-size: 11px;
+            }
+
+            .theme-button {
+                padding: 8px 10px;
+                font-size: 12px;
+            }
+
+            .container {
+                padding: 20px 12px;
+            }
+
+            .hero {
+                padding: 26px 22px;
+                border-radius: 14px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .card {
+                padding: 22px 18px;
+                border-radius: 14px;
+            }
+
+            .privacy-notice {
+                padding: 18px;
+            }
+
+            section h2 {
+                font-size: 17px;
+            }
+
+            .contact-card {
+                padding: 18px;
+            }
+
+            .contact-button {
+                display: block;
+                text-align: center;
+            }
+        }
+
+        @media print {
+            :root,
+            [data-theme="dark"] {
+                color-scheme: light;
+                --background: #ffffff;
+                --surface: #ffffff;
+                --text: #111827;
+                --heading: #064e3b;
+                --muted: #64748b;
+                --soft: #f0fdf4;
+                --border: #dddddd;
+                --green-border: #a7f3d0;
+            }
+
+            .theme-button,
+            .contact-button {
+                display: none;
+            }
+
+            .container {
+                max-width: 100%;
+                padding: 0;
+            }
+
+            .card {
+                border: none;
+                box-shadow: none;
+                padding: 12px;
+            }
+
+            .hero {
+                background: white;
+                color: #064e3b;
+                padding: 16px;
+            }
+
+            .hero-label,
+            .hero-description,
+            .metadata {
+                color: #374151;
+            }
+
+            h2 {
+                break-after: avoid;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <div class="container">
-    <header>
-      <div class="brand-row">
-        <div class="brand-name">Aamar Mess</div>
-        <div class="brand-tagline">Smart Mess Management</div>
-      </div>
-      <h1>Privacy Policy</h1>
-      <div class="meta">Effective Date: December 7, 2026 &bull; Version 1.0.0</div>
-    </header>
 
-    <main class="card">
-      <div class="highlight-box">
-        <strong>100% Offline Privacy Promise:</strong> Aamar Mess is designed to work completely offline. All mess members, advance payments, market expenses, monthly settlements, and reports stay privately on your Android device. We do not collect, upload, track, or sell your personal or financial data.
-      </div>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="brand">
 
-      <section>
-        <h2>1. Introduction</h2>
-        <p>
-          This Privacy Policy explains how <strong>Aamar Mess</strong> (developed by <strong>Wazidul Hussain</strong>) handles information when you use the Aamar Mess Android application. We are committed to protecting your privacy and keeping your mess accounting records completely under your control.
-        </p>
-      </section>
+                <div class="brand-icon" aria-hidden="true">
+                    <svg width="27" height="27"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+                        <path d="M3 10L12 3L21 10"/>
+                        <path d="M5 9V21H19V9"/>
+                        <path d="M9 21V14H15V21"/>
+                        <path d="M9 10H15"/>
+                    </svg>
+                </div>
 
-      <section>
-        <h2>2. Information Stored Locally on Your Device</h2>
-        <p>
-          Aamar Mess does not require online account registration, email verification, or cloud sign-in. Any information you enter into the app is stored exclusively in a private local SQLite database on your device, including:
-        </p>
-        <ul>
-          <li><strong>Mess Profile:</strong> Mess name and administrator name.</li>
-          <li><strong>Member Details:</strong> Member names, optional phone numbers, share types (Full or Half), and active status.</li>
-          <li><strong>Financial Records:</strong> Advance payments, daily market expenses, cooking fees, extra adjustments, monthly settlement summaries, cash handover logs, and local activity records.</li>
-          <li><strong>App Preferences &amp; Security Settings:</strong> Theme preference (Light/Dark Mode), auto-lock timeout, biometric unlock preference, and locally hashed password or Security PIN.</li>
-        </ul>
-        <p>
-          None of this data is transmitted to external servers by the developer.
-        </p>
-      </section>
+                <div>
+                    <div class="brand-name">Aamar Mess</div>
+                    <div class="tagline">Smart Mess Management</div>
+                </div>
 
-      <section>
-        <h2>3. Passwords, Security PINs &amp; Biometric Unlock</h2>
-        <p>
-          Administrator passwords and optional Security PINs are protected locally using <strong>PBKDF2WithHmacSHA256</strong> hashing with unique random salts and are never stored in plain text.
-        </p>
-        <p>
-          If you enable Biometric Unlock, authentication is handled securely by Android's built-in <code>BiometricPrompt</code> system API. Aamar Mess never accesses, reads, or stores your fingerprint or facial biometric templates.
-        </p>
-      </section>
+            </div>
 
-      <section>
-        <h2>4. Encrypted Backups &amp; Data Transfer</h2>
-        <p>
-          Aamar Mess allows you to export an encrypted text-based backup code using <strong>AES-256-GCM</strong> encryption protected by a backup password that you choose.
-        </p>
-        <ul>
-          <li>Backup codes are generated and decrypted strictly offline on your device.</li>
-          <li>Administrator passwords, Security PINs, password hashes, and biometric settings are never included in backup codes.</li>
-          <li>You are solely responsible for storing your backup code safely outside the app and remembering your backup password. The developer cannot recover lost backup codes or forgotten passwords.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>5. PDF Reports &amp; User-Initiated Sharing</h2>
-        <p>
-          Monthly Settlement Reports, Advance Payment Reports, Market Expense Reports, and Payment Receipts are generated locally on your device as offline A4 PDF documents.
-        </p>
-        <p>
-          Reports, backup codes, and payment reminder messages are shared only when you explicitly choose to share them through third-party apps (such as WhatsApp, SMS, Notes, or Email) using Android's standard share sheet or system intents. Any information you share externally is governed by the privacy policy of the app you choose.
-        </p>
-      </section>
-
-      <section>
-        <h2>6. Advertising, Analytics &amp; Third-Party Data Sharing</h2>
-        <p>
-          Aamar Mess does not display advertisements, does not sell or rent user information, and does not share your mess financial records with third-party data brokers or marketing networks.
-        </p>
-      </section>
-
-      <section>
-        <h2>7. Device Permissions</h2>
-        <p>
-          Aamar Mess adheres to least-privilege permission practices. The app does not request access to your device contacts, camera, microphone, location, or broad external media/file storage. File sharing and support emails use secure, zero-permission Android system intents and <code>FileProvider</code> temporary URI grants.
-        </p>
-      </section>
-
-      <section>
-        <h2>8. Data Retention &amp; Deletion</h2>
-        <p>
-          Because all records are stored solely on your device, you maintain complete control over retention and deletion at all times:
-        </p>
-        <ul>
-          <li>Edit or delete individual members, payments, or expenses directly inside the app.</li>
-          <li>Use <strong>Settings &rarr; Reset All App Data</strong> to permanently erase all local records.</li>
-          <li>Uninstall Aamar Mess from your Android device to remove the app's private local database.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>9. Children's Privacy</h2>
-        <p>
-          Aamar Mess is a utility designed for mess and shared-accommodation administrators. It is not directed toward children under the age of 13, and we do not knowingly collect personal information from children.
-        </p>
-      </section>
-
-      <section>
-        <h2>10. Changes to This Privacy Policy</h2>
-        <p>
-          We may update this Privacy Policy periodically to reflect improvements to the application or regulatory requirements. Any updates will be published on this page with a revised effective date.
-        </p>
-      </section>
-
-      <section>
-        <h2>11. Contact Us</h2>
-        <p>
-          If you have any privacy-related questions, requests, or concerns about Aamar Mess, please contact us:
-        </p>
-        <div class="contact-card">
-          <p><strong>App Name:</strong> Aamar Mess</p>
-          <p><strong>Developer:</strong> Wazidul Hussain (Made in Assam, India)</p>
-          <p><strong>Support Email:</strong> <a href="mailto:aamarmess.support@gmail.com">aamarmess.support@gmail.com</a></p>
+            <button class="theme-button"
+                    id="themeButton"
+                    type="button"
+                    onclick="toggleTheme()">
+                Dark Mode
+            </button>
         </div>
-      </section>
-    </main>
+    </nav>
 
-    <footer>
-      &copy; 2027 Aamar Mess. All rights reserved.
-    </footer>
-  </div>
+    <div class="container">
+
+        <header class="hero">
+            <div class="hero-label">Legal &amp; Privacy</div>
+
+            <h1>Privacy Policy</h1>
+
+            <p class="hero-description">
+                Learn how Aamar Mess handles your information,
+                protects your privacy, and keeps you in control
+                of your mess accounting records.
+            </p>
+
+            <div class="metadata">
+                <span>Effective Date: December 7, 2026</span>
+                <span>Version 1.0.0</span>
+            </div>
+        </header>
+
+        <main class="card">
+
+            <div class="privacy-notice">
+                <h2>Your Data, Your Control</h2>
+                <p>
+                    Aamar Mess is designed for offline mess
+                    management. Your accounting records remain
+                    on your device unless you choose to export
+                    or share them. The developer does not
+                    collect or sell your financial records.
+                </p>
+            </div>
+
+            <section>
+                <h2>1. Introduction</h2>
+
+                <p>
+                    This Privacy Policy describes how Aamar Mess,
+                    developed by Wazidul Hussain, handles
+                    information within its Android application.
+                    The app is intended to help administrators
+                    manage shared accommodation and mess accounts
+                    while maintaining control over their records.
+                </p>
+            </section>
+
+            <section>
+                <h2>2. Information Stored Locally</h2>
+
+                <p>
+                    Aamar Mess does not require an online account,
+                    cloud authentication, or email verification.
+                    Information entered into the app is maintained
+                    in its local SQLite database or local app storage.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Mess Profile:</strong>
+                        Mess name and administrator details.
+                    </li>
+
+                    <li>
+                        <strong>Member Information:</strong>
+                        Member names, optional phone numbers,
+                        full or half dues categories, and membership status.
+                    </li>
+
+                    <li>
+                        <strong>Financial Information:</strong>
+                        Advance payments, market expenses, cooking
+                        charges, additional expenses, monthly
+                        settlements, and cash handover records.
+                    </li>
+
+                    <li>
+                        <strong>Application Settings:</strong>
+                        Appearance preferences, security settings,
+                        automatic locking, and local activity history.
+                    </li>
+                </ul>
+
+                <p>
+                    These records are not uploaded to servers
+                    operated by the developer.
+                </p>
+            </section>
+
+            <section>
+                <h2>3. Passwords, PINs &amp; Biometric Security</h2>
+
+                <p>
+                    Administrator authentication is handled locally.
+                    Passwords and security PINs are designed to be
+                    protected through salted PBKDF2-HMAC-SHA256
+                    hashing rather than plaintext storage.
+                </p>
+
+                <p>
+                    Optional biometric authentication uses Android's
+                    system authentication interface. The application
+                    does not obtain or retain fingerprint or facial
+                    recognition templates.
+                </p>
+
+                <p>
+                    Administrators should keep their authentication
+                    credentials confidential and protect access
+                    to their devices.
+                </p>
+            </section>
+
+            <section>
+                <h2>4. Encrypted Backups &amp; Data Transfer</h2>
+
+                <p>
+                    The application provides a text-based backup
+                    mechanism intended to protect exported records
+                    with AES-256-GCM encryption and a user-selected
+                    backup password.
+                </p>
+
+                <ul>
+                    <li>
+                        Backup creation and restoration take place
+                        locally without requiring a developer-operated
+                        cloud service.
+                    </li>
+
+                    <li>
+                        Administrator credentials, PINs, authentication
+                        hashes, and biometric preferences are excluded
+                        from backup codes.
+                    </li>
+
+                    <li>
+                        Users are responsible for securely retaining
+                        their backup codes and passwords.
+                    </li>
+
+                    <li>
+                        The developer cannot retrieve forgotten
+                        backup passwords or missing backup codes.
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. PDF Reports &amp; Information Sharing</h2>
+
+                <p>
+                    Accounting reports, including monthly
+                    settlements, advance payments and market
+                    expenses, are prepared locally on the device.
+                </p>
+
+                <p>
+                    Users may choose to share reports, backup
+                    codes, receipts or reminders through supported
+                    Android sharing options.
+                </p>
+
+                <p>
+                    Information sent through external services,
+                    including messaging and email applications,
+                    is subject to the privacy practices of those
+                    services. Users should review shared information
+                    before sending it.
+                </p>
+            </section>
+
+            <section>
+                <h2>6. Advertising, Analytics &amp; Third Parties</h2>
+
+                <p>
+                    Aamar Mess does not display advertisements,
+                    sell personal information, or provide mess
+                    accounting records to advertising networks
+                    or data brokers.
+                </p>
+
+                <p>
+                    External applications opened by the user
+                    operate under their own privacy policies.
+                </p>
+            </section>
+
+            <section>
+                <h2>7. Device Permissions</h2>
+
+                <p>
+                    Aamar Mess is designed to request only the
+                    permissions necessary for its supported features.
+                </p>
+
+                <p>
+                    The application does not require access to
+                    contacts, precise location, camera, microphone,
+                    or unrestricted device file storage for its
+                    core accounting functions.
+                </p>
+
+                <p>
+                    Android system authentication and temporary
+                    file-access mechanisms may be used for biometric
+                    unlocking and user-requested report sharing.
+                </p>
+            </section>
+
+            <section>
+                <h2>8. Data Retention &amp; Deletion</h2>
+
+                <p>
+                    Administrators control the records retained
+                    within the application.
+                </p>
+
+                <ul>
+                    <li>
+                        Individual records can be edited or removed
+                        through the available app features.
+                    </li>
+
+                    <li>
+                        The reset option under Settings can be
+                        used to erase locally stored application data.
+                    </li>
+
+                    <li>
+                        Uninstalling the application removes its
+                        private local application storage.
+                    </li>
+                </ul>
+
+                <p>
+                    <strong>Important:</strong> Resetting or uninstalling
+                    the application does not automatically delete
+                    backup codes, PDF reports, or other copies
+                    previously saved or shared outside the app.
+                    Users must delete those copies separately.
+                </p>
+            </section>
+
+            <section>
+                <h2>9. Children's Privacy</h2>
+
+                <p>
+                    Aamar Mess is intended for administrators
+                    managing mess accounts and shared accommodation.
+                    It is not specifically intended for children
+                    under 13 years of age. The developer does not
+                    knowingly collect children's personal information.
+                </p>
+            </section>
+
+            <section>
+                <h2>10. Changes to This Privacy Policy</h2>
+
+                <p>
+                    This policy may be revised when application
+                    features, privacy practices, or applicable
+                    requirements change.
+                </p>
+
+                <p>
+                    Updated versions will be made available on
+                    this website with the corresponding effective date.
+                </p>
+            </section>
+
+            <section>
+                <h2>11. Contact Us</h2>
+
+                <p>
+                    For privacy questions, feedback, or assistance
+                    regarding Aamar Mess, please contact the developer.
+                </p>
+
+                <div class="contact-card">
+
+                    <p>
+                        <strong>Application:</strong> Aamar Mess
+                    </p>
+
+                    <p>
+                        <strong>Developer:</strong> Wazidul Hussain
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong> Assam, India
+                    </p>
+
+                    <p>
+                        <strong>Support Email:</strong><br>
+                        <a href="mailto:aamarmess.support@gmail.com">
+                            aamarmess.support@gmail.com
+                        </a>
+                    </p>
+
+                    <a class="contact-button"
+                       href="mailto:aamarmess.support@gmail.com?subject=Aamar%20Mess%20Support%20Request">
+                        Contact Support
+                    </a>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-brand">Aamar Mess</div>
+            <p>Smart Mess Management</p>
+            <p>&copy; 2026 Aamar Mess. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const root = document.documentElement;
+        const themeButton = document.getElementById("themeButton");
+
+        function applyTheme(theme) {
+            root.setAttribute("data-theme", theme);
+
+            themeButton.textContent =
+                theme === "dark" ? "Light Mode" : "Dark Mode";
+
+            themeButton.setAttribute(
+                "aria-label",
+                theme === "dark"
+                    ? "Switch to light mode"
+                    : "Switch to dark mode"
+            );
+
+            document.querySelector('meta[name="theme-color"]')
+                .setAttribute(
+                    "content",
+                    theme === "dark" ? "#101613" : "#064e3b"
+                );
+        }
+
+        function toggleTheme() {
+            const currentTheme = root.getAttribute("data-theme");
+
+            const newTheme =
+                currentTheme === "dark" ? "light" : "dark";
+
+            applyTheme(newTheme);
+
+            try {
+                localStorage.setItem("aamar-mess-theme", newTheme);
+            } catch (error) {
+                // Theme switching still works without storage.
+            }
+        }
+
+        let savedTheme = null;
+
+        try {
+            savedTheme = localStorage.getItem("aamar-mess-theme");
+        } catch (error) {
+            // Use the default theme.
+        }
+
+        applyTheme(savedTheme === "dark" ? "dark" : "light");
+    </script>
+
 </body>
 </html>
